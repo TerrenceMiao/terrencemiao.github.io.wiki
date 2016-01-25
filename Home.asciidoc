@@ -1,7 +1,7 @@
-Welcome to the terrencemiao.github.io wiki
+#### Welcome to http://terrencemiao.github.io/[terrencemiao.github.io] wiki
 
 ## How to
-* https://github.com/TerrenceMiao/terrencemiao.github.io/wiki/How-to-install-Oracle-JDK-8-on-Amazon-AWS-instance[How to install Oracle JDK 8 on Amazon AWS instance]
+* How to install Oracle JDK 8 on Amazon AWS instance, https://github.com/TerrenceMiao/terrencemiao.github.io/wiki/How-to-install-Oracle-JDK-8-on-Amazon-AWS-instance[_https://github.com/TerrenceMiao/terrencemiao.github.io/wiki/How-to-install-Oracle-JDK-8-on-Amazon-AWS-instance_]
 
 
 
