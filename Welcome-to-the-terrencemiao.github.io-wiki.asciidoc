@@ -1,1 +1,4 @@
-How to
+# How to
+https://github.com/TerrenceMiao/terrencemiao.github.io/wiki/How-to-install-Oracle-JDK-8-on-Amazon-AWS-instance[How to install Oracle JDK 8 on Amazon AWS instance]
+
+# Reference
