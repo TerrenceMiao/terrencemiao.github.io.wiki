@@ -1,0 +1,15 @@
+### Download Sun Java 8 SDK from Oracle
+[source.console]
+$ wget --no-cookies --header "Cookie: gpw_e24=xxx; oraclelicense=accept-securebackup-cookie;"
+http://download.oracle.com/otn-pub/java/jdk/8u72-b15/jdk-8u72-linux-x64.tar.gz
+
+### Create one more alternative for Sun Java 8 SDK
+[source.console]
+----
+$ sudo /usr/sbin/alternatives --install /usr/bin/java java /usr/local/jdk1.8.0_72/bin/java 20000
+
+$ java -version
+java version "1.8.0_72"
+Java(TM) SE Runtime Environment (build 1.8.0_72-b15)
+Java HotSpot(TM) 64-Bit Server VM (build 25.72-b15, mixed mode)
+----
